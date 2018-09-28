@@ -1,4 +1,3 @@
-[toc]
 Welcome to the p3c wiki!
 
 ## 手动构建
